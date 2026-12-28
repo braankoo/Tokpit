@@ -68,7 +68,7 @@ func (r *llamaRunner) ready(ctx context.Context, name string, numCtx int) (llama
 	api, up := r.api()
 	loaded := map[string]int{}
 	if up {
-		if err := waitFor10s(ctx, api); err != nil {
+		if err := r.waitReady(ctx, api); err != nil {
 			return nil, err
 		}
 		running, err := api.Running(ctx)
@@ -110,17 +110,35 @@ func (r *llamaRunner) ready(ctx context.Context, name string, numCtx int) (llama
 			return nil, fmt.Errorf("starting llama.cpp: %w", err)
 		}
 		api = r.env.LlamaCpp(s)
-		if err := waitFor10s(ctx, api); err != nil {
+		if err := r.waitReady(ctx, api); err != nil {
 			return nil, err
 		}
 	}
 	return api, api.Load(ctx, name, numCtx)
 }
 
-func waitFor10s(ctx context.Context, api llamaAPI) error {
-	ctx, cancel := context.WithTimeout(ctx, 10*time.Second)
+// llamaStartTimeout is generous: the first start after an install or a
+// reboot can take well over 10 seconds on macOS.
+const llamaStartTimeout = 60 * time.Second
+
+// waitReady returns once the server answers, or as soon as it has died.
+func (r *llamaRunner) waitReady(ctx context.Context, api llamaAPI) error {
+	ctx, cancel := context.WithTimeout(ctx, llamaStartTimeout)
 	defer cancel()
-	return api.Wait(ctx)
+	done := make(chan error, 1)
+	go func() { done <- api.Wait(ctx) }()
+	tick := time.NewTicker(500 * time.Millisecond)
+	defer tick.Stop()
+	for {
+		select {
+		case err := <-done:
+			return err
+		case <-tick.C:
+			if _, ok := r.env.LlamaCppServer(); !ok {
+				return errors.New("llama.cpp stopped while it was starting; its log says why")
+			}
+		}
+	}
 }
 
 func (r *llamaRunner) Load(ctx context.Context, name string, numCtx int) error {

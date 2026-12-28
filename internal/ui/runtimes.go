@@ -2,6 +2,7 @@ package ui
 
 import (
 	"context"
+	"encoding/json"
 	"errors"
 	"fmt"
 	"os/exec"
@@ -213,7 +214,7 @@ func canToggleRuntime(a *App) bool {
 	case "llamacpp", "lmstudio":
 		return true
 	case "ollama":
-		return b.Service == "systemd" || b.Service == "app"
+		return b.Service == "systemd" || b.Service == "app" || b.Service == "brew"
 	}
 	return false
 }
@@ -330,10 +331,31 @@ func (a *App) toggleOllama(b backend.Backend) tea.Cmd {
 			{key: "n", label: "cancel"},
 		}, lines: []string{"Loaded models are unloaded and downloads stop.", sDim.Render("It starts again at the next boot, or with s.")}}
 		return nil
+	case b.Service == "brew" && !running:
+		return a.quiet("Ollama", "start", "brew", "services", "start", "ollama")
+	case b.Service == "brew":
+		return a.stopBrewOllama()
 	case !running:
 		return a.quiet("Ollama", "start", "open", "-a", "Ollama")
 	default:
 		return a.quiet("Ollama", "stop", "osascript", "-e", `quit app "Ollama"`)
+	}
+}
+
+// stopBrewOllama stops Homebrew's service. An Ollama started by hand is not
+// part of it, and brew would report success without stopping anything.
+func (a *App) stopBrewOllama() tea.Cmd {
+	stop := a.quiet("Ollama", "stop", "brew", "services", "stop", "ollama")
+	run := a.env.RunQuiet
+	return func() tea.Msg {
+		out, err := run("brew", "services", "info", "ollama", "--json")
+		var info []struct {
+			Running bool `json:"running"`
+		}
+		if err == nil && json.Unmarshal([]byte(out), &info) == nil && len(info) == 1 && !info[0].Running {
+			return runtimeStartedMsg{err: errors.New("Ollama was not started by Homebrew; stop it where it was started (ollama serve)")}
+		}
+		return stop()
 	}
 }
 
