@@ -143,6 +143,8 @@ func specs() []spec {
 					return "sudo systemctl start ollama"
 				case "app":
 					return "open -a Ollama"
+				case "brew":
+					return "brew services start ollama"
 				case "docker":
 					return "docker start <ollama container>"
 				}
@@ -361,6 +363,9 @@ func detectOne(ctx context.Context, s spec, containers []container) Backend {
 			b.Service = "app"
 		}
 	}
+	if s.id == "ollama" && b.Service == "" && runtime.GOOS == "darwin" && fromHomebrew(b.Binary, "ollama") {
+		b.Service = "brew"
+	}
 	if s.unit != "" && runtime.GOOS == "linux" && systemdUnitLoaded(ctx, s.unit) {
 		b.Service = "systemd"
 	}
@@ -420,6 +425,16 @@ func findBinary(names, extra []string) string {
 		}
 	}
 	return ""
+}
+
+// fromHomebrew tells whether a command belongs to a Homebrew formula: brew
+// links it into its bin folder from Cellar/<formula>/<version>.
+func fromHomebrew(bin, formula string) bool {
+	if bin == "" {
+		return false
+	}
+	p, err := filepath.EvalSymlinks(bin)
+	return err == nil && strings.Contains(p, "/Cellar/"+formula+"/")
 }
 
 // exists treats "permission denied" as present: model folders of system
