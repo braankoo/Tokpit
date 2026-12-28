@@ -1,0 +1,24 @@
+╭─ 1 Machine ────────────────────╮╭─ Overview─Context─Compare─Chat─Agent ──────╮
+│ RAM █████░░░░░░░░ 32.0G total  ││ qwen3:8b · Ollama · context 8k · 6.4 GiB … │
+│ For models 17.1 GiB now · 33.… ││ Local models trade some quality for        │
+│ 8 cores · NVIDIA 1.3G VRAM fr… ││ privacy and zero cost per token. On this   │
+╰────────────────────────────────╯│ machine an 8B model at 4-bit quantisation  │
+╭─ 2 Runtimes ───────────────────╮│ fits in the GPU's 8 GiB with room for an   │
+│   ● Ollama          ! v0.40.16 ││ 8k context, so replies arrive at a         │
+│   ○ llama.cpp    not installed ││ comfortable reading speed. Larger          │
+│   ◐ LM Studio          stopped ││ contexts spill into system RAM and slow    │
+│   ○ vLLM         not installed ││ down.                                      │
+╰──────────────────────── 1 of 4 ╯│ Ollama · read 1840 tokens at 4600 tok/s ·  │
+╭─ 3 Models ─────────────────────╮│ wrote 700 tokens at 35.0 tok/s             │
+│ Running in Ollama (1)          ││ chat so far 2540 tokens of 8k context      │
+│ ▌ ● qwen3:8b     6.4G   8k  4m ││ (31%) · about 357 MiB of memory            │
+│ Available (2)                  ││                                            │
+│     gemma3:12b   7.6G  23k   ✔ ││                                            │
+╰──────────────────────── 1 of 3 ╯│                                            │
+╭─ 4 Catalog ────────────────────╮│ Context ███████░░░░░░░░░░░░░ 2540 / 8k 31% │
+│   ✔ smollm2:135m     258M   8k ││ █ earlier 1640  █ you 200  █ reply 700     │
+╰─────────────────────── 1 of 34 ╯│ ┃ Message qwen3:8b  (/clear starts a new   │
+╭─ 5 Tasks ──────────────────────╮│ ┃ chat)                                    │
+│ no downloads                   ││ ┃                                          │
+╰────────────────────────────────╯╰────────────────────────────────────────────╯
+ enter send · ctrl+r history · ctrl+j newlin… DEMO · budget 17.1 GiB · ● Ollama

@@ -1,0 +1,24 @@
+╭─ 1 Machine ────────────────────╮╭─ Overview ─────────────────────────────────╮
+│ RAM █████░░░░░░░░ 32.0G total  ││ MACHINE                                    │
+│ For models 17.1 GiB now · 33.… ││ System      linux/amd64                    │
+│ 8 cores · NVIDIA 1.3G VRAM fr… ││ CPU         AMD Ryzen 7 7840HS w/ Radeon … │
+╰────────────────────────────────╯│             8 cores, 16 threads            │
+╭╭────────────────────────────────────────────────────────────────────────────╮│
+││                                                                            ││
+││  Conversations  3 of 3                                                     ││
+││  search any words from the conversation                                    ││
+││                                                                            ││
+╰│  ▌ 12:00    chat  qwen3:8b         What fits on this machine?              ││
+╭│    26 Dec   agent qwen3:8b         Make Greet use the name                 ││
+││    24 Dec   chat  qwen3:8b         Summarise this text: a long story abo…  ││
+││                                                                            ││
+││  qwen3:8b · 2 messages                                                     ││
+││  enter continue · ctrl+e export · ctrl+d delete · esc close                ││
+╰│                                                                            ││
+╭╰────────────────────────────────────────────────────────────────────────────╯│
+│   ✔ smollm2:135m     258M   8k ││                                            │
+╰─────────────────────── 1 of 34 ╯│ WARNINGS                                   │
+╭─ 5 Tasks ──────────────────────╮│ ! Ollama listens on all network interfaces │
+│ no downloads                   ││   (port 11434): other machines on your     │
+╰────────────────────────────────╯╰────────────────────────────────────────────╯
+ c chat · enter open · ? keys                 DEMO · budget 17.1 GiB · ● Ollama

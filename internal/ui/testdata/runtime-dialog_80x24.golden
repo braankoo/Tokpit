@@ -1,0 +1,24 @@
+╭─ 1 Machine ────────────────────╮╭─ Status ───────────────────────────────────╮
+│ RAM █████░░░░░░░░ 32.0G total  ││ llama.cpp  not installed                   │
+│ For models 17.1 GiB now · 33.… ││                                            │
+│ 8 cores · NVIDIA 1.3G VRAM fr… ││                                            │
+╰────────────────────────────────╯│ i install · shows what it will run and as… │
+╭─ 2 ╭────────────────────────────────────────────────────────────────────╮    │
+│   ●│                                                                    │    │
+│ ▌ ○│  Install llama.cpp                                                 │    │
+│   ◐│                                                                    │    │
+│   ○│  [y] prebuilt release from GitHub                                  │    │
+╰────│      b13729 ubuntu-vulkan-x64 · 28 MiB · sha256 checked            │    │
+╭─ 3 │      Vulkan build: runs on this machine's GPU, CPU as fallback.    │    │
+│ Run│      Goes to Tokpit's data folder; llama-server and llama-cli are  │    │
+│   ●│      linked into ~/.local/bin.                                     │    │
+│ Ava│                                                                    │    │
+│    │  [y] prebuilt release from GitHub   [n] cancel   [esc] close       │    │
+╰────│                                                                    │    │
+╭─ 4 ╰────────────────────────────────────────────────────────────────────╯    │
+│   ✔ smollm2:135m     258M   8k ││                                            │
+╰─────────────────────── 1 of 34 ╯│                                            │
+╭─ 5 Tasks ──────────────────────╮│                                            │
+│ no downloads                   ││                                            │
+╰────────────────────────────────╯╰────────────────────────────────────────────╯
+ i install · enter open · ? keys              DEMO · budget 17.1 GiB · ● Ollama

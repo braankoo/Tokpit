@@ -1,0 +1,60 @@
+╭─ 1 Machine ──────────────────────────────────────╮╭─ Overview ─ Context ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ RAM ████████████░░░░░░░░░░░░░░░░░░░ 32.0G total  ││ smollm2:135m                                                                                                                                     │
+│ For models 17.1 GiB now · 33.1 GiB freed         ││ llama · 134.52M · F16                                                                                                                            │
+│ 8 cores · NVIDIA 1.3G VRAM free                  ││                                                                                                                                                  │
+╰──────────────────────────────────────────────────╯│ ✔ fits with up to 8k context now · runs on GPU+CPU                                                                                               │
+╭─ 2 Runtimes ─────────────────────────────────────╮│                                                                                                                                                  │
+│   ● Ollama                            ! v0.40.16 ││ Weights     258 MiB                                                                                                                              │
+│   ○ llama.cpp                      not installed ││ Trained ctx 8k (8192 tokens)                                                                                                                     │
+│   ◐ LM Studio                            stopped ││ Layers      30                                                                                                                                   │
+│   ○ vLLM                           not installed ││ KV cache    22 KiB per token (f16)                                                                                                               │
+╰────────────────────────────────────────── 1 of 4 ╯│ License     Apache License                                                                                                                       │
+╭─ 3 Models ───────────────────────────────────────╮│                                                                                                                                                  │
+│ Running in Ollama (1)                            ││ i install · t context                                                                                                                            │
+│   ● qwen3:8b                       6.4G   8k  4m ││                                                                                                                                                  │
+│ Available (2)                                    ││                                                                                                                                                  │
+│     gemma3:12b                     7.6G  23k   ✔ ││                                                                                                                                                  │
+│     llama3.1:8b                    4.6G  94k   ✔ ││ ╭──────────────────────────────────────────────────────────────────────────────────────────╮                                                     │
+│                                                  ││ │                                                                                          │                                                     │
+│                                                  ││ │  Catalog                                                                                 │                                                     │
+│                                                  ││ │    i                   download the model (shows size, disk and fit first)               │                                                     │
+│                                                  ││ │    c                   chat with the model, if installed (not here)                      │                                                     │
+│                                                  ││ │    t                   choose the context size and see memory at each                    │                                                     │
+│                                                  ││ │    r                   look for new and popular models on ollama.com (installs nothing)  │                                                     │
+│                                                  ││ │    f                   show only models that fit now                                     │                                                     │
+│                                                  ││ │    /                   filter; enter looks up any Ollama model by name                   │                                                     │
+│                                                  ││ │    enter               move focus to the main panel                                      │                                                     │
+│                                                  ││ │    ↑↓ jk pgup/dn g G   move in the list                                                  │                                                     │
+│                                                  ││ │    ←→ hl               previous / next panel                                             │                                                     │
+│                                                  ││ │                                                                                          │                                                     │
+│                                                  ││ │  Everywhere                                                                              │                                                     │
+│                                                  ││ │    ?                   show all keys for this place                                      │                                                     │
+│                                                  ││ │    1–5                 jump to panel 1–5                                                 │                                                     │
+│                                                  ││ │    tab                 next panel                                                        │                                                     │
+│                                                  ││ │    shift+tab           previous panel                                                    │                                                     │
+│                                                  ││ │    [/]                 previous / next tab of the main panel                             │                                                     │
+│                                                  ││ │    +/_                 screen mode: normal → half → full                                 │                                                     │
+│                                                  ││ │    H                   saved chats and agent work: search, continue, export              │                                                     │
+│                                                  ││ │    R                   rescan hardware and runtimes                                      │                                                     │
+│                                                  ││ │    q                   quit                                                              │                                                     │
+│                                                  ││ │                                                                                          │                                                     │
+│                                                  ││ │  Mouse: click to focus, click a tab to open it, wheel to scroll.                         │                                                     │
+╰────────────────────────────────────────── 1 of 3 ╯│ │  [esc] close                                                                             │                                                     │
+╭─ 4 Catalog ──────────────────────────────────────╮│ │                                                                                          │                                                     │
+│ ▌ ✔ smollm2:135m                       258M   8k ││ ╰──────────────────────────────────────────────────────────────────────────────────────────╯                                                     │
+│   ✔ qwen3:0.6b                         498M  40k ││                                                                                                                                                  │
+│   ✔ llama3.2:1b                        1.2G 128k ││                                                                                                                                                  │
+│   ✔ gemma3:1b                          769M  32k ││                                                                                                                                                  │
+│   ✔ deepseek-r1:1.5b                   1.0G 128k ││                                                                                                                                                  │
+│   ✔ qwen3:1.7b                         1.3G  40k ││                                                                                                                                                  │
+│   ✔ llama3.2:3b                        1.9G 128k ││                                                                                                                                                  │
+│   ✔ granite4:3b                        2.0G 128k ││                                                                                                                                                  │
+│   ✔ phi4-mini:3.8b                     2.3G 113k ││                                                                                                                                                  │
+│   ✔ qwen3:4b                           2.3G 100k ││                                                                                                                                                  │
+│   ✔ gemma3:4b                          3.1G 100k ││                                                                                                                                                  │
+│   ✔ gemma3n:e4b                        9.1G  32k ││                                                                                                                                                  │
+╰───────────────────────────────────────── 1 of 34 ╯│                                                                                                                                                  │
+╭─ 5 Tasks ────────────────────────────────────────╮│                                                                                                                                                  │
+│ no downloads                                     ││                                                                                                                                                  │
+╰──────────────────────────────────────────────────╯╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+ i install · t context · r refresh · f fits only · / filter · enter open · ? keys                                                                                     DEMO · budget 17.1 GiB · ● Ollama

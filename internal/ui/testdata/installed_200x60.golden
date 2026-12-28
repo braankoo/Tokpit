@@ -1,0 +1,60 @@
+╭─ 1 Machine ──────────────────────────────────────╮╭─ Overview ─ Context ─ Compare ─ Chat ─ Agent ────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ RAM ████████████░░░░░░░░░░░░░░░░░░░ 32.0G total  ││ qwen3:8b  ● installed  · in Ollama, 6.4 GiB at 8k                                                                                                │
+│ For models 17.1 GiB now · 33.1 GiB freed         ││ qwen3 · 8.2B · Q4_K_M                                                                                                                            │
+│ 8 cores · NVIDIA 1.3G VRAM free                  ││                                                                                                                                                  │
+╰──────────────────────────────────────────────────╯│ ✔ fits with up to 40k context now · runs on GPU+CPU                                                                                              │
+╭─ 2 Runtimes ─────────────────────────────────────╮│                                                                                                                                                  │
+│   ● Ollama                            ! v0.40.16 ││ Runs with   Ollama (r changes it)                                                                                                                │
+│   ○ llama.cpp                      not installed ││ Tools       yes (a opens the coding agent)                                                                                                       │
+│   ◐ LM Studio                            stopped ││ Weights     4.9 GiB                                                                                                                              │
+│   ○ vLLM                           not installed ││ Trained ctx 40k (40960 tokens)                                                                                                                   │
+╰────────────────────────────────────────── 1 of 4 ╯│ Layers      36                                                                                                                                   │
+╭─ 3 Models ───────────────────────────────────────╮│ KV cache    144 KiB per token (f16)                                                                                                              │
+│ Running in Ollama (1)                            ││ License     Apache License                                                                                                                       │
+│ ▌ ● qwen3:8b                       6.4G   8k  4m ││ Defaults    repeat_penalty 1 · temperature 0.6 · top_k 20 · top_p 0.95                                                                           │
+│ Available (2)                                    ││                                                                                                                                                  │
+│     gemma3:12b                     7.6G  23k   ✔ ││ c chat · space load/unload · r runner · t context · d delete                                                                                     │
+│     llama3.1:8b                    4.6G  94k   ✔ ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+╰────────────────────────────────────────── 1 of 3 ╯│                                                                                                                                                  │
+╭─ 4 Catalog ──────────────────────────────────────╮│                                                                                                                                                  │
+│   ✔ smollm2:135m                       258M   8k ││                                                                                                                                                  │
+│   ✔ qwen3:0.6b                         498M  40k ││                                                                                                                                                  │
+│   ✔ llama3.2:1b                        1.2G 128k ││                                                                                                                                                  │
+│   ✔ gemma3:1b                          769M  32k ││                                                                                                                                                  │
+│   ✔ deepseek-r1:1.5b                   1.0G 128k ││                                                                                                                                                  │
+│   ✔ qwen3:1.7b                         1.3G  40k ││                                                                                                                                                  │
+╰───────────────────────────────────────── 1 of 34 ╯│                                                                                                                                                  │
+╭─ 5 Tasks ────────────────────────────────────────╮│                                                                                                                                                  │
+│ no downloads                                     ││                                                                                                                                                  │
+╰──────────────────────────────────────────────────╯╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+ c chat · space load/unload · r runner · a agent · m compare · t context · d delete · / filter · enter open · ? keys                                                  DEMO · budget 17.1 GiB · ● Ollama

@@ -1,0 +1,60 @@
+╭─ 1 Machine ──────────────────────────────────────╮╭─ Overview ─ Context ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ RAM ████████████░░░░░░░░░░░░░░░░░░░ 32.0G total  ││ gpt-oss:120b                                                                                                                                     │
+│ For models 17.1 GiB now · 33.1 GiB freed         ││ gpt-oss · 116.8B · MXFP4                                                                                                                         │
+│ 8 cores · NVIDIA 1.3G VRAM free                  ││                                                                                                                                                  │
+╰──────────────────────────────────────────────────╯│ ✘ too big — needs more memory than this machine has                                                                                              │
+╭─ 2 Runtimes ─────────────────────────────────────╮│                                                                                                                                                  │
+│   ● Ollama                            ! v0.40.16 ││ Weights     60.9 GiB                                                                                                                             │
+│   ○ llama.cpp                      not installed ││ Trained ctx 128k (131072 tokens)                                                                                                                 │
+│   ◐ LM Studio                            stopped ││ Layers      36                                                                                                                                   │
+│   ○ vLLM                           not installed ││ KV cache    72 KiB per token (f16)                                                                                                               │
+╰────────────────────────────────────────── 1 of 4 ╯│ MoE         128 experts, 4 active (memory counts all, speed the active ones)                                                                     │
+╭─ 3 Models ───────────────────────────────────────╮│ Attention   sliding window 128: totals are an upper bound                                                                                        │
+│ Running in Ollama (1)                            ││ License     Apache License                                                                                                                       │
+│   ● qwen3:8b                       6.4G   8k  4m ││ Defaults    temperature 1                                                                                                                        │
+│ Available (2)                                    ││                                                                                                                                                  │
+│     gemma3:12b                     7.6G  23k   ✔ ││ i install · t context                                                                                                                            │
+│     llama3.1:8b                    4.6G  94k   ✔ ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││          ╭───────────────────────────────────────────────────────────────────────╮                                                               │
+│                                                  ││          │                                                                       │                                                               │
+│                                                  ││          │  Install gpt-oss:120b?                                                │                                                               │
+│                                                  ││          │                                                                       │                                                               │
+│                                                  ││          │  Download    60.9 GiB                                                 │                                                               │
+│                                                  ││          │  Free disk   182 GiB  on /usr/share/ollama/.ollama/models             │                                                               │
+│                                                  ││          │  Here        ✘ too big                                                │                                                               │
+│                                                  ││          │  License     Apache License                                           │                                                               │
+│                                                  ││          │                                                                       │                                                               │
+│                                                  ││          │  It downloads in the background (panel 5).                            │                                                               │
+│                                                  ││          │                                                                       │                                                               │
+│                                                  ││          │  This model does not fit in this machine's memory. It would not run.  │                                                               │
+│                                                  ││          │                                                                       │                                                               │
+│                                                  ││          │  [y] download   [n] cancel   [esc] close                              │                                                               │
+│                                                  ││          │                                                                       │                                                               │
+│                                                  ││          ╰───────────────────────────────────────────────────────────────────────╯                                                               │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+╰────────────────────────────────────────── 1 of 3 ╯│                                                                                                                                                  │
+╭─ 4 Catalog ──────────────────────────────────────╮│                                                                                                                                                  │
+│   ✔ deepseek-r1:14b                    8.4G  41k ││                                                                                                                                                  │
+│   ✔ gpt-oss:20b                       12.8G  66k ││                                                                                                                                                  │
+│   ✔ mistral-small3.2:24b              14.1G  11k ││                                                                                                                                                  │
+│   ✔ devstral:24b                      13.3G  16k ││                                                                                                                                                  │
+│   ✔ magistral:24b                     13.3G  16k ││                                                                                                                                                  │
+│   ◐ gemma3:27b                        16.2G  32k ││                                                                                                                                                  │
+│   ◐ qwen3:30b                         17.3G 154k ││                                                                                                                                                  │
+│   ◐ qwen3-coder:30b                   17.3G 154k ││                                                                                                                                                  │
+│   ◐ qwen3:32b                         18.8G  40k ││                                                                                                                                                  │
+│   ◐ deepseek-r1:32b                   18.5G  52k ││                                                                                                                                                  │
+│   ✘ llama3.3:70b                      39.6G    – ││                                                                                                                                                  │
+│ ▌ ✘ gpt-oss:120b                      60.9G    – ││                                                                                                                                                  │
+╰──────────────────────────────────────── 34 of 34 ╯│                                                                                                                                                  │
+╭─ 5 Tasks ────────────────────────────────────────╮│                                                                                                                                                  │
+│ no downloads                                     ││                                                                                                                                                  │
+╰──────────────────────────────────────────────────╯╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+ i install · t context · r refresh · f fits only · / filter · enter open · ? keys                                                                                     DEMO · budget 17.1 GiB · ● Ollama

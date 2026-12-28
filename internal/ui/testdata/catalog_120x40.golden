@@ -1,0 +1,40 @@
+╭─ 1 Machine ──────────────────────────╮╭─ Overview ─ Context ─────────────────────────────────────────────────────────╮
+│ RAM ███████░░░░░░░░░░░░ 32.0G total  ││ gemma3:1b                                                                    │
+│ For models 17.1 GiB now · 33.1 GiB … ││ gemma3 · 999.89M · Q4_K_M                                                    │
+│ 8 cores · NVIDIA 1.3G VRAM free      ││                                                                              │
+╰──────────────────────────────────────╯│ ✔ fits with up to 32k context now · runs on GPU+CPU                          │
+╭─ 2 Runtimes ─────────────────────────╮│                                                                              │
+│   ● Ollama                ! v0.40.16 ││ Weights     769 MiB                                                          │
+│   ○ llama.cpp          not installed ││ Trained ctx 32k (32768 tokens)                                               │
+│   ◐ LM Studio                stopped ││ Layers      26                                                               │
+│   ○ vLLM               not installed ││ KV cache    26 KiB per token (f16)                                           │
+╰────────────────────────────── 1 of 4 ╯│ Attention   sliding window 512: totals are an upper bound                    │
+╭─ 3 Models ───────────────────────────╮│ License     Gemma Terms of Use                                               │
+│ Running in Ollama (1)                ││ Defaults    temperature 1 · top_k 64 · top_p 0.95                            │
+│   ● qwen3:8b           6.4G   8k  4m ││                                                                              │
+│ Available (2)                        ││ i install · t context                                                        │
+│     gemma3:12b         7.6G  23k   ✔ ││                                                                              │
+│     llama3.1:8b        4.6G  94k   ✔ ││                                                                              │
+│                                      ││                                                                              │
+│                                      ││                                                                              │
+│                                      ││                                                                              │
+│                                      ││                                                                              │
+╰────────────────────────────── 1 of 3 ╯│                                                                              │
+╭─ 4 Catalog ──────────────────────────╮│                                                                              │
+│   ✔ smollm2:135m           258M   8k ││                                                                              │
+│   ✔ qwen3:0.6b             498M  40k ││                                                                              │
+│   ✔ llama3.2:1b            1.2G 128k ││                                                                              │
+│ ▌ ✔ gemma3:1b              769M  32k ││                                                                              │
+│   ✔ deepseek-r1:1.5b       1.0G 128k ││                                                                              │
+│   ✔ qwen3:1.7b             1.3G  40k ││                                                                              │
+│   ✔ llama3.2:3b            1.9G 128k ││                                                                              │
+│   ✔ granite4:3b            2.0G 128k ││                                                                              │
+│   ✔ phi4-mini:3.8b         2.3G 113k ││                                                                              │
+│   ✔ qwen3:4b               2.3G 100k ││                                                                              │
+│   ✔ gemma3:4b              3.1G 100k ││                                                                              │
+│   ✔ gemma3n:e4b            9.1G  32k ││                                                                              │
+╰───────────────────────────── 4 of 34 ╯│                                                                              │
+╭─ 5 Tasks ────────────────────────────╮│                                                                              │
+│ no downloads                         ││                                                                              │
+╰──────────────────────────────────────╯╰──────────────────────────────────────────────────────────────────────────────╯
+ i install · t context · r refresh · f fits only · / filter · enter open · ? keys     DEMO · budget 17.1 GiB · ● Ollama

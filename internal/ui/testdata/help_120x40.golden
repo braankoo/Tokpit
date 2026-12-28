@@ -1,0 +1,40 @@
+╭─ 1 Machine ──────────────────────────╮╭─ Overview ─ Context ─────────────────────────────────────────────────────────╮
+│ RAM ███████░░░░░░░░░░░░ 32.0G total  ││ smollm2:135m                                                                 │
+│ For models 17.1 GiB now · 33.1 GiB … ││ llama · 134.52M · F16                                                        │
+│ 8 cores · NVIDIA 1.3G VRAM free      ││                                                                              │
+╰──────────────────────────────────────╯│ ✔ fits with up to 8k context now · runs on GPU+CPU                           │
+╭─ 2 Runtimes ─────────────────────────╮│                                                                              │
+│   ● Ollama  ╭──────────────────────────────────────────────────────────────────────────────────────────╮             │
+│   ○ llama.cp│                                                                                          │             │
+│   ◐ LM Studi│  Catalog                                                                                 │             │
+│   ○ vLLM    │    i                   download the model (shows size, disk and fit first)               │             │
+╰─────────────│    c                   chat with the model, if installed (not here)                      │             │
+╭─ 3 Models ──│    t                   choose the context size and see memory at each                    │             │
+│ Running in O│    r                   look for new and popular models on ollama.com (installs nothing)  │             │
+│   ● qwen3:8b│    f                   show only models that fit now                                     │             │
+│ Available (2│    /                   filter; enter looks up any Ollama model by name                   │             │
+│     gemma3:1│    enter               move focus to the main panel                                      │             │
+│     llama3.1│    ↑↓ jk pgup/dn g G   move in the list                                                  │             │
+│             │    ←→ hl               previous / next panel                                             │             │
+│             │                                                                                          │             │
+│             │  Everywhere                                                                              │             │
+│             │    ?                   show all keys for this place                                      │             │
+╰─────────────│    1–5                 jump to panel 1–5                                                 │             │
+╭─ 4 Catalog ─│    tab                 next panel                                                        │             │
+│ ▌ ✔ smollm2:│    shift+tab           previous panel                                                    │             │
+│   ✔ qwen3:0.│    [/]                 previous / next tab of the main panel                             │             │
+│   ✔ llama3.2│    +/_                 screen mode: normal → half → full                                 │             │
+│   ✔ gemma3:1│    H                   saved chats and agent work: search, continue, export              │             │
+│   ✔ deepseek│    R                   rescan hardware and runtimes                                      │             │
+│   ✔ qwen3:1.│    q                   quit                                                              │             │
+│   ✔ llama3.2│                                                                                          │             │
+│   ✔ granite4│  Mouse: click to focus, click a tab to open it, wheel to scroll.                         │             │
+│   ✔ phi4-min│  [esc] close                                                                             │             │
+│   ✔ qwen3:4b│                                                                                          │             │
+│   ✔ gemma3:4╰──────────────────────────────────────────────────────────────────────────────────────────╯             │
+│   ✔ gemma3n:e4b            9.1G  32k ││                                                                              │
+╰───────────────────────────── 1 of 34 ╯│                                                                              │
+╭─ 5 Tasks ────────────────────────────╮│                                                                              │
+│ no downloads                         ││                                                                              │
+╰──────────────────────────────────────╯╰──────────────────────────────────────────────────────────────────────────────╯
+ i install · t context · r refresh · f fits only · / filter · enter open · ? keys     DEMO · budget 17.1 GiB · ● Ollama

@@ -1,0 +1,40 @@
+╭─ 1 Machine ──────────────────────────╮╭─ Overview ─ Context ─ Compare ─ Chat ─ Agent ────────────────────────────────╮
+│ RAM ███████░░░░░░░░░░░░ 32.0G total  ││ Coding agent  ·  Pi with qwen3:8b                                            │
+│ For models 17.1 GiB now · 33.1 GiB … ││                                                                              │
+│ 8 cores · NVIDIA 1.3G VRAM free      ││ Pi reads and edits files and runs commands in the folder below, using this   │
+╰──────────────────────────────────────╯│ model. It asks before it changes a file or runs a command.                   │
+╭─ 2 Runtimes ─────────────────────────╮│                                                                              │
+│   ● Ollama                ! v0.40.16 ││ Pi          not installed · i installs it                                    │
+│   ○ llama.cpp          not installed ││ Runs with   Ollama (r changes it)                                            │
+│   ◐ LM Studio                stopped ││ Context     32k · about 10.1 GiB of memory                                   │
+│   ○ vLLM               not installed ││ Folder      /home/demo/project                                               │
+╰────────────────────────────── 1 of 4 ╯│                                                                              │
+╭─ 3 Models ───────────────────────────╮│ ! A command you allow can do anything you can. Use a folder you have in git  │
+│ Running in Ollama (1)                ││ or can lose.                                                                 │
+│ ▌ ● qwen3:8b           6.4G   8k  4m ││                                                                              │
+│ Available (2)                        ││ i install Pi · f folder                                                      │
+│     gemma3:12b         7.6G  23k   ✔ ││                                                                              │
+│     llama3.1:8b        4.6G  94k   ✔ ││                                                                              │
+│                                      ││                                                                              │
+│                                      ││                                                                              │
+│                                      ││                                                                              │
+│                                      ││                                                                              │
+│                                      ││                                                                              │
+│                                      ││                                                                              │
+│                                      ││                                                                              │
+│                                      ││                                                                              │
+│                                      ││                                                                              │
+│                                      ││                                                                              │
+╰────────────────────────────── 1 of 3 ╯│                                                                              │
+╭─ 4 Catalog ──────────────────────────╮│                                                                              │
+│   ✔ smollm2:135m           258M   8k ││                                                                              │
+│   ✔ qwen3:0.6b             498M  40k ││                                                                              │
+│   ✔ llama3.2:1b            1.2G 128k ││                                                                              │
+│   ✔ gemma3:1b              769M  32k ││                                                                              │
+│   ✔ deepseek-r1:1.5b       1.0G 128k ││                                                                              │
+│   ✔ qwen3:1.7b             1.3G  40k ││                                                                              │
+╰───────────────────────────── 1 of 34 ╯│                                                                              │
+╭─ 5 Tasks ────────────────────────────╮│                                                                              │
+│ no downloads                         ││                                                                              │
+╰──────────────────────────────────────╯╰──────────────────────────────────────────────────────────────────── esc back ╯
+ enter start · f folder · i install Pi · esc back · c chat · space load/unload · r r… DEMO · budget 17.1 GiB · ● Ollama

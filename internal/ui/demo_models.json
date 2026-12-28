@@ -1,0 +1,1042 @@
+[
+ {
+  "family": "qwen2",
+  "file_type": "Q4_K_M",
+  "license": "MIT License",
+  "meta": {
+   "general.architecture": "qwen2",
+   "qwen2.attention.head_count": 12,
+   "qwen2.attention.head_count_kv": 2,
+   "qwen2.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+   "qwen2.block_count": 28,
+   "qwen2.context_length": 131072,
+   "qwen2.embedding_length": 1536,
+   "qwen2.feed_forward_length": 8960,
+   "qwen2.rope.freq_base": 10000
+  },
+  "model_type": "1.8B",
+  "params": {
+   "stop": [
+    "<\uff5cbegin\u2581of\u2581sentence\uff5c>",
+    "<\uff5cend\u2581of\u2581sentence\uff5c>",
+    "<\uff5cUser\uff5c>",
+    "<\uff5cAssistant\uff5c>"
+   ]
+  },
+  "ref": "deepseek-r1:1.5b",
+  "weights": 1117320512
+ },
+ {
+  "family": "qwen2",
+  "file_type": "Q4_K_M",
+  "license": "MIT License",
+  "meta": {
+   "general.architecture": "qwen2",
+   "qwen2.attention.head_count": 40,
+   "qwen2.attention.head_count_kv": 8,
+   "qwen2.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+   "qwen2.block_count": 48,
+   "qwen2.context_length": 131072,
+   "qwen2.embedding_length": 5120,
+   "qwen2.feed_forward_length": 13824,
+   "qwen2.rope.freq_base": 1000000
+  },
+  "model_type": "14.8B",
+  "params": {
+   "stop": [
+    "<\uff5cbegin\u2581of\u2581sentence\uff5c>",
+    "<\uff5cend\u2581of\u2581sentence\uff5c>",
+    "<\uff5cUser\uff5c>",
+    "<\uff5cAssistant\uff5c>"
+   ]
+  },
+  "ref": "deepseek-r1:14b",
+  "weights": 8988109952
+ },
+ {
+  "family": "qwen2",
+  "file_type": "Q4_K_M",
+  "license": "MIT License",
+  "meta": {
+   "general.architecture": "qwen2",
+   "qwen2.attention.head_count": 40,
+   "qwen2.attention.head_count_kv": 8,
+   "qwen2.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+   "qwen2.block_count": 64,
+   "qwen2.context_length": 131072,
+   "qwen2.embedding_length": 5120,
+   "qwen2.feed_forward_length": 27648,
+   "qwen2.rope.freq_base": 1000000
+  },
+  "model_type": "32.8B",
+  "params": {
+   "stop": [
+    "<\uff5cbegin\u2581of\u2581sentence\uff5c>",
+    "<\uff5cend\u2581of\u2581sentence\uff5c>",
+    "<\uff5cUser\uff5c>",
+    "<\uff5cAssistant\uff5c>"
+   ]
+  },
+  "ref": "deepseek-r1:32b",
+  "weights": 19851335552
+ },
+ {
+  "family": "qwen3",
+  "file_type": "Q4_K_M",
+  "license": "MIT License",
+  "meta": {
+   "general.architecture": "qwen3",
+   "qwen3.attention.head_count": 32,
+   "qwen3.attention.head_count_kv": 8,
+   "qwen3.attention.key_length": 128,
+   "qwen3.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+   "qwen3.attention.value_length": 128,
+   "qwen3.block_count": 36,
+   "qwen3.context_length": 131072,
+   "qwen3.embedding_length": 4096,
+   "qwen3.feed_forward_length": 12288,
+   "qwen3.rope.freq_base": 1000000,
+   "qwen3.rope.scaling.factor": 4,
+   "qwen3.rope.scaling.original_context_length": 32768
+  },
+  "model_type": "8.2B",
+  "params": {
+   "stop": [
+    "<\uff5cbegin\u2581of\u2581sentence\uff5c>",
+    "<\uff5cend\u2581of\u2581sentence\uff5c>",
+    "<\uff5cUser\uff5c>",
+    "<\uff5cAssistant\uff5c>"
+   ],
+   "temperature": 0.6,
+   "top_p": 0.95
+  },
+  "ref": "deepseek-r1:8b",
+  "weights": 5225373760
+ },
+ {
+  "family": "llama",
+  "file_type": "Q4_K_M",
+  "license": "Apache License",
+  "meta": {
+   "general.architecture": "llama",
+   "llama.attention.head_count": 32,
+   "llama.attention.head_count_kv": 8,
+   "llama.attention.key_length": 128,
+   "llama.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+   "llama.attention.value_length": 128,
+   "llama.block_count": 40,
+   "llama.context_length": 131072,
+   "llama.embedding_length": 5120,
+   "llama.feed_forward_length": 32768,
+   "llama.rope.dimension_count": 128,
+   "llama.rope.freq_base": 1000000000,
+   "llama.vocab_size": 131072
+  },
+  "model_type": "23.6B",
+  "params": {},
+  "ref": "devstral:24b",
+  "weights": 14333909728
+ },
+ {
+  "family": "gemma3",
+  "file_type": "Q4_K_M",
+  "license": "Gemma Terms of Use",
+  "meta": {
+   "gemma3.attention.head_count": 16,
+   "gemma3.attention.head_count_kv": 8,
+   "gemma3.attention.key_length": 256,
+   "gemma3.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+   "gemma3.attention.sliding_window": 1024,
+   "gemma3.attention.value_length": 256,
+   "gemma3.block_count": 48,
+   "gemma3.context_length": 131072,
+   "gemma3.embedding_length": 3840,
+   "gemma3.feed_forward_length": 15360,
+   "gemma3.rope.freq_base": 1000000,
+   "gemma3.rope.scaling.factor": 8,
+   "general.architecture": "gemma3"
+  },
+  "model_type": "11.8B",
+  "params": {
+   "stop": [
+    "<end_of_turn>"
+   ],
+   "temperature": 1,
+   "top_k": 64,
+   "top_p": 0.95
+  },
+  "ref": "gemma3:12b",
+  "weights": 8164030720
+ },
+ {
+  "family": "gemma3",
+  "file_type": "Q4_K_M",
+  "license": "Gemma Terms of Use",
+  "meta": {
+   "gemma3.attention.head_count": 4,
+   "gemma3.attention.head_count_kv": 1,
+   "gemma3.attention.key_length": 256,
+   "gemma3.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+   "gemma3.attention.sliding_window": 512,
+   "gemma3.attention.value_length": 256,
+   "gemma3.block_count": 26,
+   "gemma3.context_length": 32768,
+   "gemma3.embedding_length": 1152,
+   "gemma3.feed_forward_length": 6912,
+   "gemma3.rope.freq_base": 1000000,
+   "gemma3.rope.freq_base_swa": 10000,
+   "general.architecture": "gemma3"
+  },
+  "model_type": "999.89M",
+  "params": {
+   "stop": [
+    "<end_of_turn>"
+   ],
+   "temperature": 1,
+   "top_k": 64,
+   "top_p": 0.95
+  },
+  "ref": "gemma3:1b",
+  "weights": 806058400
+ },
+ {
+  "family": "gemma3",
+  "file_type": "Q4_K_M",
+  "license": "Gemma Terms of Use",
+  "meta": {
+   "gemma3.attention.head_count": 32,
+   "gemma3.attention.head_count_kv": 16,
+   "gemma3.attention.key_length": 128,
+   "gemma3.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+   "gemma3.attention.sliding_window": 1024,
+   "gemma3.attention.value_length": 128,
+   "gemma3.block_count": 62,
+   "gemma3.context_length": 131072,
+   "gemma3.embedding_length": 5376,
+   "gemma3.feed_forward_length": 21504,
+   "gemma3.rope.freq_base": 1000000,
+   "gemma3.rope.scaling.factor": 8,
+   "general.architecture": "gemma3"
+  },
+  "model_type": "27.0B",
+  "params": {
+   "stop": [
+    "<end_of_turn>"
+   ],
+   "temperature": 1,
+   "top_k": 64,
+   "top_p": 0.95
+  },
+  "ref": "gemma3:27b",
+  "weights": 17413400640
+ },
+ {
+  "family": "gemma3",
+  "file_type": "Q4_K_M",
+  "license": "Gemma Terms of Use",
+  "meta": {
+   "gemma3.attention.head_count": 8,
+   "gemma3.attention.head_count_kv": 4,
+   "gemma3.attention.key_length": 256,
+   "gemma3.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+   "gemma3.attention.sliding_window": 1024,
+   "gemma3.attention.value_length": 256,
+   "gemma3.block_count": 34,
+   "gemma3.context_length": 131072,
+   "gemma3.embedding_length": 2560,
+   "gemma3.feed_forward_length": 10240,
+   "gemma3.rope.freq_base": 1000000,
+   "gemma3.rope.scaling.factor": 8,
+   "general.architecture": "gemma3"
+  },
+  "model_type": "3.9B",
+  "params": {
+   "stop": [
+    "<end_of_turn>"
+   ],
+   "temperature": 1,
+   "top_k": 64,
+   "top_p": 0.95
+  },
+  "ref": "gemma3:4b",
+  "weights": 3350263392
+ },
+ {
+  "family": "gemma3n",
+  "file_type": "Q4_K_M",
+  "license": "Gemma Terms of Use",
+  "meta": {
+   "gemma3n.altup.active_idx": 0,
+   "gemma3n.altup.correct_scale": true,
+   "gemma3n.altup.lr_multiplier": 0,
+   "gemma3n.altup.num_inputs": 4,
+   "gemma3n.attention.head_count": 8,
+   "gemma3n.attention.head_count_kv": 2,
+   "gemma3n.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+   "gemma3n.attention.shared_kv_layers": 15,
+   "gemma3n.attention.sliding_window": 512,
+   "gemma3n.block_count": 35,
+   "gemma3n.context_length": 32768,
+   "gemma3n.embedding_length": 2048,
+   "gemma3n.embedding_length_per_layer_input": 256,
+   "gemma3n.feed_forward_length": 16384,
+   "gemma3n.head_dim": 256,
+   "gemma3n.rope.freq_base": 1000000,
+   "gemma3n.rope.freq_base_local": 10000,
+   "general.architecture": "gemma3n"
+  },
+  "model_type": "6.9B",
+  "params": {},
+  "ref": "gemma3n:e4b",
+  "weights": 9768572992
+ },
+ {
+  "family": "gpt-oss",
+  "file_type": "MXFP4",
+  "license": "Apache License",
+  "meta": {
+   "general.architecture": "gpt-oss",
+   "gpt-oss.attention.head_count": 64,
+   "gpt-oss.attention.head_count_kv": 8,
+   "gpt-oss.attention.key_length": 64,
+   "gpt-oss.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+   "gpt-oss.attention.sliding_window": 128,
+   "gpt-oss.attention.value_length": 64,
+   "gpt-oss.block_count": 36,
+   "gpt-oss.context_length": 131072,
+   "gpt-oss.embedding_length": 2880,
+   "gpt-oss.expert_count": 128,
+   "gpt-oss.expert_feed_forward_length": 2880,
+   "gpt-oss.expert_used_count": 4,
+   "gpt-oss.feed_forward_length": 2880,
+   "gpt-oss.rope.freq_base": 150000,
+   "gpt-oss.rope.scaling.factor": 32,
+   "gpt-oss.rope.scaling.original_context_length": 4096
+  },
+  "model_type": "116.8B",
+  "params": {
+   "temperature": 1
+  },
+  "ref": "gpt-oss:120b",
+  "weights": 65369800832
+ },
+ {
+  "family": "gpt-oss",
+  "file_type": "MXFP4",
+  "license": "Apache License",
+  "meta": {
+   "general.architecture": "gpt-oss",
+   "gpt-oss.attention.head_count": 64,
+   "gpt-oss.attention.head_count_kv": 8,
+   "gpt-oss.attention.key_length": 64,
+   "gpt-oss.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+   "gpt-oss.attention.sliding_window": 128,
+   "gpt-oss.attention.value_length": 64,
+   "gpt-oss.block_count": 24,
+   "gpt-oss.context_length": 131072,
+   "gpt-oss.embedding_length": 2880,
+   "gpt-oss.expert_count": 32,
+   "gpt-oss.expert_feed_forward_length": 2880,
+   "gpt-oss.expert_used_count": 4,
+   "gpt-oss.feed_forward_length": 2880,
+   "gpt-oss.rope.freq_base": 150000,
+   "gpt-oss.rope.scaling.factor": 32,
+   "gpt-oss.rope.scaling.original_context_length": 4096
+  },
+  "model_type": "20.9B",
+  "params": {
+   "temperature": 1
+  },
+  "ref": "gpt-oss:20b",
+  "weights": 13793422816
+ },
+ {
+  "family": "granite",
+  "file_type": "Q4_K_M",
+  "license": "Apache License",
+  "meta": {
+   "general.architecture": "granite",
+   "granite.attention.head_count": 40,
+   "granite.attention.head_count_kv": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "granite.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+   "granite.attention.scale": 0.015625,
+   "granite.block_count": 40,
+   "granite.context_length": 131072,
+   "granite.embedding_length": 2560,
+   "granite.embedding_scale": 12,
+   "granite.expert_count": 0,
+   "granite.expert_shared_feed_forward_length": 8192,
+   "granite.expert_used_count": 0,
+   "granite.feed_forward_length": 8192,
+   "granite.logit_scale": 10,
+   "granite.residual_scale": 0.2199999988079071,
+   "granite.rope.dimension_count": 64,
+   "granite.rope.freq_base": 10000000,
+   "granite.rope.scaling.finetuned": true,
+   "granite.ssm.conv_kernel": 4,
+   "granite.ssm.group_count": 1,
+   "granite.ssm.inner_size": 5120,
+   "granite.ssm.state_size": 256,
+   "granite.ssm.time_step_rank": 128,
+   "granite.vocab_size": 100352
+  },
+  "model_type": "3.4B",
+  "params": {},
+  "ref": "granite4:3b",
+  "weights": 2099502528
+ },
+ {
+  "family": "llama",
+  "file_type": "Q4_K_M",
+  "license": "LLAMA 3.1 COMMUNITY LICENSE AGREEMENT",
+  "meta": {
+   "general.architecture": "llama",
+   "llama.attention.head_count": 32,
+   "llama.attention.head_count_kv": 8,
+   "llama.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+   "llama.block_count": 32,
+   "llama.context_length": 131072,
+   "llama.embedding_length": 4096,
+   "llama.feed_forward_length": 14336,
+   "llama.rope.dimension_count": 128,
+   "llama.rope.freq_base": 500000,
+   "llama.vocab_size": 128256
+  },
+  "model_type": "8.0B",
+  "params": {
+   "stop": [
+    "<|start_header_id|>",
+    "<|end_header_id|>",
+    "<|eot_id|>"
+   ]
+  },
+  "ref": "llama3.1:8b",
+  "weights": 4920738944
+ },
+ {
+  "family": "llama",
+  "file_type": "Q8_0",
+  "license": "**Llama 3.2** **Acceptable Use Policy**",
+  "meta": {
+   "general.architecture": "llama",
+   "llama.attention.head_count": 32,
+   "llama.attention.head_count_kv": 8,
+   "llama.attention.key_length": 64,
+   "llama.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+   "llama.attention.value_length": 64,
+   "llama.block_count": 16,
+   "llama.context_length": 131072,
+   "llama.embedding_length": 2048,
+   "llama.feed_forward_length": 8192,
+   "llama.rope.dimension_count": 64,
+   "llama.rope.freq_base": 500000,
+   "llama.vocab_size": 128256
+  },
+  "model_type": "1.2B",
+  "params": {},
+  "ref": "llama3.2:1b",
+  "weights": 1321082688
+ },
+ {
+  "family": "llama",
+  "file_type": "Q4_K_M",
+  "license": "**Llama 3.2** **Acceptable Use Policy**",
+  "meta": {
+   "general.architecture": "llama",
+   "llama.attention.head_count": 24,
+   "llama.attention.head_count_kv": 8,
+   "llama.attention.key_length": 128,
+   "llama.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+   "llama.attention.value_length": 128,
+   "llama.block_count": 28,
+   "llama.context_length": 131072,
+   "llama.embedding_length": 3072,
+   "llama.feed_forward_length": 8192,
+   "llama.rope.dimension_count": 128,
+   "llama.rope.freq_base": 500000,
+   "llama.vocab_size": 128256
+  },
+  "model_type": "3.2B",
+  "params": {
+   "stop": [
+    "<|start_header_id|>",
+    "<|end_header_id|>",
+    "<|eot_id|>"
+   ]
+  },
+  "ref": "llama3.2:3b",
+  "weights": 2019377376
+ },
+ {
+  "family": "llama",
+  "file_type": "Q4_K_M",
+  "license": "Llama 3.3 Acceptable Use Policy",
+  "meta": {
+   "general.architecture": "llama",
+   "llama.attention.head_count": 64,
+   "llama.attention.head_count_kv": 8,
+   "llama.attention.key_length": 128,
+   "llama.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+   "llama.attention.value_length": 128,
+   "llama.block_count": 80,
+   "llama.context_length": 131072,
+   "llama.embedding_length": 8192,
+   "llama.feed_forward_length": 28672,
+   "llama.rope.dimension_count": 128,
+   "llama.rope.freq_base": 500000,
+   "llama.vocab_size": 128256
+  },
+  "model_type": "70.6B",
+  "params": {
+   "stop": [
+    "<|start_header_id|>",
+    "<|end_header_id|>",
+    "<|eot_id|>"
+   ]
+  },
+  "ref": "llama3.3:70b",
+  "weights": 42520398528
+ },
+ {
+  "family": "llama",
+  "file_type": "Q4_K_M",
+  "license": "Apache License",
+  "meta": {
+   "general.architecture": "llama",
+   "llama.attention.head_count": 32,
+   "llama.attention.head_count_kv": 8,
+   "llama.attention.key_length": 128,
+   "llama.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+   "llama.attention.value_length": 128,
+   "llama.block_count": 40,
+   "llama.context_length": 40000,
+   "llama.embedding_length": 5120,
+   "llama.feed_forward_length": 32768,
+   "llama.rope.dimension_count": 128,
+   "llama.rope.freq_base": 1000000000,
+   "llama.vocab_size": 131072
+  },
+  "model_type": "23.6B",
+  "params": {
+   "temperature": 0.7,
+   "top_p": 0.95
+  },
+  "ref": "magistral:24b",
+  "weights": 14333907488
+ },
+ {
+  "family": "mistral3",
+  "file_type": "Q4_K_M",
+  "license": "Apache License",
+  "meta": {
+   "general.architecture": "mistral3",
+   "mistral3.attention.head_count": 32,
+   "mistral3.attention.head_count_kv": 8,
+   "mistral3.attention.key_length": 128,
+   "mistral3.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+   "mistral3.attention.value_length": 128,
+   "mistral3.block_count": 40,
+   "mistral3.context_length": 131072,
+   "mistral3.embedding_length": 5120,
+   "mistral3.feed_forward_length": 32768,
+   "mistral3.image_token_index": 10,
+   "mistral3.mm.projector_bias": false,
+   "mistral3.rope.dimension_count": 128,
+   "mistral3.rope.freq_base": 1000000000,
+   "mistral3.spatial_merge_size": 2,
+   "mistral3.vision.attention.head_count": 16,
+   "mistral3.vision.attention.key_length": 64,
+   "mistral3.vision.block_count": 24,
+   "mistral3.vision.embedding_length": 1024,
+   "mistral3.vision.feed_forward_length": 4096,
+   "mistral3.vision.image_size": 1540,
+   "mistral3.vision.num_channels": 3,
+   "mistral3.vision.patch_size": 14,
+   "mistral3.vision.rope.freq_base": 10000,
+   "mistral3.vocab_size": 131072
+  },
+  "model_type": "24.0B",
+  "params": {
+   "temperature": 0.15
+  },
+  "ref": "mistral-small3.2:24b",
+  "weights": 15177369888
+ },
+ {
+  "family": "llama",
+  "file_type": "Q4_K_M",
+  "license": "Apache License",
+  "meta": {
+   "general.architecture": "llama",
+   "llama.attention.head_count": 32,
+   "llama.attention.head_count_kv": 8,
+   "llama.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+   "llama.block_count": 32,
+   "llama.context_length": 32768,
+   "llama.embedding_length": 4096,
+   "llama.feed_forward_length": 14336,
+   "llama.rope.dimension_count": 128,
+   "llama.rope.freq_base": 1000000,
+   "llama.vocab_size": 32768
+  },
+  "model_type": "7.2B",
+  "params": {
+   "stop": [
+    "[INST]",
+    "[/INST]"
+   ]
+  },
+  "ref": "mistral:7b",
+  "weights": 4372811712
+ },
+ {
+  "family": "phi3",
+  "file_type": "Q4_K_M",
+  "license": "Microsoft.",
+  "meta": {
+   "general.architecture": "phi3",
+   "phi3.attention.head_count": 24,
+   "phi3.attention.head_count_kv": 8,
+   "phi3.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+   "phi3.attention.sliding_window": 262144,
+   "phi3.block_count": 32,
+   "phi3.context_length": 131072,
+   "phi3.embedding_length": 3072,
+   "phi3.feed_forward_length": 8192,
+   "phi3.rope.dimension_count": 96,
+   "phi3.rope.freq_base": 10000,
+   "phi3.rope.scaling.attn_factor": 1.190238118171692,
+   "phi3.rope.scaling.original_context_length": 4096
+  },
+  "model_type": "3.8B",
+  "params": {},
+  "ref": "phi4-mini:3.8b",
+  "weights": 2491874624
+ },
+ {
+  "family": "phi3",
+  "file_type": "Q4_K_M",
+  "license": "Microsoft.",
+  "meta": {
+   "general.architecture": "phi3",
+   "phi3.attention.head_count": 40,
+   "phi3.attention.head_count_kv": 10,
+   "phi3.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+   "phi3.attention.sliding_window": 131072,
+   "phi3.block_count": 40,
+   "phi3.context_length": 16384,
+   "phi3.embedding_length": 5120,
+   "phi3.feed_forward_length": 17920,
+   "phi3.rope.dimension_count": 128,
+   "phi3.rope.freq_base": 250000,
+   "phi3.rope.scaling.original_context_length": 16384
+  },
+  "model_type": "14.7B",
+  "params": {
+   "stop": [
+    "<|im_start|>",
+    "<|im_end|>",
+    "<|im_sep|>"
+   ]
+  },
+  "ref": "phi4:14b",
+  "weights": 9053114464
+ },
+ {
+  "family": "qwen2",
+  "file_type": "Q4_K_M",
+  "license": "Apache License",
+  "meta": {
+   "general.architecture": "qwen2",
+   "qwen2.attention.head_count": 40,
+   "qwen2.attention.head_count_kv": 8,
+   "qwen2.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+   "qwen2.block_count": 48,
+   "qwen2.context_length": 32768,
+   "qwen2.embedding_length": 5120,
+   "qwen2.feed_forward_length": 13824,
+   "qwen2.rope.freq_base": 1000000
+  },
+  "model_type": "14.8B",
+  "params": {},
+  "ref": "qwen2.5-coder:14b",
+  "weights": 8988110784
+ },
+ {
+  "family": "qwen2",
+  "file_type": "Q4_K_M",
+  "license": "Apache License",
+  "meta": {
+   "general.architecture": "qwen2",
+   "qwen2.attention.head_count": 28,
+   "qwen2.attention.head_count_kv": 4,
+   "qwen2.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+   "qwen2.block_count": 28,
+   "qwen2.context_length": 32768,
+   "qwen2.embedding_length": 3584,
+   "qwen2.feed_forward_length": 18944,
+   "qwen2.rope.freq_base": 1000000
+  },
+  "model_type": "7.6B",
+  "params": {},
+  "ref": "qwen2.5-coder:7b",
+  "weights": 4683074048
+ },
+ {
+  "family": "qwen3moe",
+  "file_type": "Q4_K_M",
+  "license": "Apache License",
+  "meta": {
+   "general.architecture": "qwen3moe",
+   "qwen3moe.attention.head_count": 32,
+   "qwen3moe.attention.head_count_kv": 4,
+   "qwen3moe.attention.key_length": 128,
+   "qwen3moe.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+   "qwen3moe.attention.value_length": 128,
+   "qwen3moe.block_count": 48,
+   "qwen3moe.context_length": 262144,
+   "qwen3moe.embedding_length": 2048,
+   "qwen3moe.expert_count": 128,
+   "qwen3moe.expert_feed_forward_length": 768,
+   "qwen3moe.expert_shared_feed_forward_length": 0,
+   "qwen3moe.expert_used_count": 8,
+   "qwen3moe.feed_forward_length": 5472,
+   "qwen3moe.rope.freq_base": 10000000
+  },
+  "model_type": "30.5B",
+  "params": {
+   "repeat_penalty": 1.05,
+   "stop": [
+    "<|im_start|>",
+    "<|im_end|>",
+    "<|endoftext|>"
+   ],
+   "temperature": 0.7,
+   "top_k": 20,
+   "top_p": 0.8
+  },
+  "ref": "qwen3-coder:30b",
+  "weights": 18556688736
+ },
+ {
+  "family": "qwen3vl",
+  "file_type": "Q4_K_M",
+  "license": "Apache License",
+  "meta": {
+   "general.architecture": "qwen3vl",
+   "qwen3vl.attention.head_count": 32,
+   "qwen3vl.attention.head_count_kv": 8,
+   "qwen3vl.attention.key_length": 128,
+   "qwen3vl.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+   "qwen3vl.attention.value_length": 128,
+   "qwen3vl.block_count": 36,
+   "qwen3vl.context_length": 262144,
+   "qwen3vl.embedding_length": 4096,
+   "qwen3vl.feed_forward_length": 12288,
+   "qwen3vl.n_deepstack_layers": 3,
+   "qwen3vl.rope.dimension_sections": [
+    24,
+    20,
+    20,
+    0
+   ],
+   "qwen3vl.rope.freq_base": 5000000
+  },
+  "model_type": "8.2B",
+  "params": {
+   "temperature": 1,
+   "top_k": 20,
+   "top_p": 0.95
+  },
+  "ref": "qwen3-vl:8b",
+  "weights": 6190960096
+ },
+ {
+  "family": "qwen3",
+  "file_type": "Q4_K_M",
+  "license": "Apache License",
+  "meta": {
+   "general.architecture": "qwen3",
+   "qwen3.attention.head_count": 16,
+   "qwen3.attention.head_count_kv": 8,
+   "qwen3.attention.key_length": 128,
+   "qwen3.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+   "qwen3.attention.value_length": 128,
+   "qwen3.block_count": 28,
+   "qwen3.context_length": 40960,
+   "qwen3.embedding_length": 1024,
+   "qwen3.feed_forward_length": 3072,
+   "qwen3.rope.freq_base": 1000000
+  },
+  "model_type": "751.63M",
+  "params": {
+   "repeat_penalty": 1,
+   "stop": [
+    "<|im_start|>",
+    "<|im_end|>"
+   ],
+   "temperature": 0.6,
+   "top_k": 20,
+   "top_p": 0.95
+  },
+  "ref": "qwen3:0.6b",
+  "weights": 522640096
+ },
+ {
+  "family": "qwen3",
+  "file_type": "Q4_K_M",
+  "license": "Apache License",
+  "meta": {
+   "general.architecture": "qwen3",
+   "qwen3.attention.head_count": 16,
+   "qwen3.attention.head_count_kv": 8,
+   "qwen3.attention.key_length": 128,
+   "qwen3.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+   "qwen3.attention.value_length": 128,
+   "qwen3.block_count": 28,
+   "qwen3.context_length": 40960,
+   "qwen3.embedding_length": 2048,
+   "qwen3.feed_forward_length": 6144,
+   "qwen3.rope.freq_base": 1000000
+  },
+  "model_type": "2.0B",
+  "params": {
+   "repeat_penalty": 1,
+   "stop": [
+    "<|im_start|>",
+    "<|im_end|>"
+   ],
+   "temperature": 0.6,
+   "top_k": 20,
+   "top_p": 0.95
+  },
+  "ref": "qwen3:1.7b",
+  "weights": 1359279776
+ },
+ {
+  "family": "qwen3",
+  "file_type": "Q4_K_M",
+  "license": "Apache License",
+  "meta": {
+   "general.architecture": "qwen3",
+   "qwen3.attention.head_count": 40,
+   "qwen3.attention.head_count_kv": 8,
+   "qwen3.attention.key_length": 128,
+   "qwen3.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+   "qwen3.attention.value_length": 128,
+   "qwen3.block_count": 40,
+   "qwen3.context_length": 40960,
+   "qwen3.embedding_length": 5120,
+   "qwen3.feed_forward_length": 17408,
+   "qwen3.rope.freq_base": 1000000
+  },
+  "model_type": "14.8B",
+  "params": {
+   "repeat_penalty": 1,
+   "stop": [
+    "<|im_start|>",
+    "<|im_end|>"
+   ],
+   "temperature": 0.6,
+   "top_k": 20,
+   "top_p": 0.95
+  },
+  "ref": "qwen3:14b",
+  "weights": 9276184896
+ },
+ {
+  "family": "qwen3moe",
+  "file_type": "Q4_K_M",
+  "license": "Apache License",
+  "meta": {
+   "general.architecture": "qwen3moe",
+   "qwen3moe.attention.head_count": 32,
+   "qwen3moe.attention.head_count_kv": 4,
+   "qwen3moe.attention.key_length": 128,
+   "qwen3moe.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+   "qwen3moe.attention.value_length": 128,
+   "qwen3moe.block_count": 48,
+   "qwen3moe.context_length": 262144,
+   "qwen3moe.embedding_length": 2048,
+   "qwen3moe.expert_count": 128,
+   "qwen3moe.expert_feed_forward_length": 768,
+   "qwen3moe.expert_used_count": 8,
+   "qwen3moe.feed_forward_length": 6144,
+   "qwen3moe.rope.freq_base": 10000000
+  },
+  "model_type": "30.5B",
+  "params": {
+   "repeat_penalty": 1,
+   "stop": [
+    "<|im_start|>",
+    "<|im_end|>"
+   ],
+   "temperature": 0.6,
+   "top_k": 20,
+   "top_p": 0.95
+  },
+  "ref": "qwen3:30b",
+  "weights": 18556685856
+ },
+ {
+  "family": "qwen3",
+  "file_type": "Q4_K_M",
+  "license": "Apache License",
+  "meta": {
+   "general.architecture": "qwen3",
+   "qwen3.attention.head_count": 64,
+   "qwen3.attention.head_count_kv": 8,
+   "qwen3.attention.key_length": 128,
+   "qwen3.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+   "qwen3.attention.value_length": 128,
+   "qwen3.block_count": 64,
+   "qwen3.context_length": 40960,
+   "qwen3.embedding_length": 5120,
+   "qwen3.feed_forward_length": 25600,
+   "qwen3.rope.freq_base": 1000000
+  },
+  "model_type": "32.8B",
+  "params": {
+   "repeat_penalty": 1,
+   "stop": [
+    "<|im_start|>",
+    "<|im_end|>"
+   ],
+   "temperature": 0.6,
+   "top_k": 20,
+   "top_p": 0.95
+  },
+  "ref": "qwen3:32b",
+  "weights": 20201240160
+ },
+ {
+  "family": "qwen3",
+  "file_type": "Q4_K_M",
+  "license": "Apache License",
+  "meta": {
+   "general.architecture": "qwen3",
+   "qwen3.attention.head_count": 32,
+   "qwen3.attention.head_count_kv": 8,
+   "qwen3.attention.key_length": 128,
+   "qwen3.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+   "qwen3.attention.value_length": 128,
+   "qwen3.block_count": 36,
+   "qwen3.context_length": 262144,
+   "qwen3.embedding_length": 2560,
+   "qwen3.feed_forward_length": 9728,
+   "qwen3.rope.freq_base": 5000000
+  },
+  "model_type": "4.0B",
+  "params": {
+   "repeat_penalty": 1,
+   "stop": [
+    "<|im_start|>",
+    "<|im_end|>"
+   ],
+   "temperature": 0.6,
+   "top_k": 20,
+   "top_p": 0.95
+  },
+  "ref": "qwen3:4b",
+  "weights": 2497280480
+ },
+ {
+  "family": "qwen3",
+  "file_type": "Q4_K_M",
+  "license": "Apache License",
+  "meta": {
+   "general.architecture": "qwen3",
+   "qwen3.attention.head_count": 32,
+   "qwen3.attention.head_count_kv": 8,
+   "qwen3.attention.key_length": 128,
+   "qwen3.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+   "qwen3.attention.value_length": 128,
+   "qwen3.block_count": 36,
+   "qwen3.context_length": 40960,
+   "qwen3.embedding_length": 4096,
+   "qwen3.feed_forward_length": 12288,
+   "qwen3.rope.freq_base": 1000000
+  },
+  "model_type": "8.2B",
+  "params": {
+   "repeat_penalty": 1,
+   "stop": [
+    "<|im_start|>",
+    "<|im_end|>"
+   ],
+   "temperature": 0.6,
+   "top_k": 20,
+   "top_p": 0.95
+  },
+  "ref": "qwen3:8b",
+  "weights": 5225374496
+ },
+ {
+  "family": "llama",
+  "file_type": "F16",
+  "license": "Apache License",
+  "meta": {
+   "general.architecture": "llama",
+   "llama.attention.head_count": 9,
+   "llama.attention.head_count_kv": 3,
+   "llama.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+   "llama.block_count": 30,
+   "llama.context_length": 8192,
+   "llama.embedding_length": 576,
+   "llama.feed_forward_length": 1536,
+   "llama.rope.dimension_count": 64,
+   "llama.rope.freq_base": 100000,
+   "llama.vocab_size": 49152
+  },
+  "model_type": "134.52M",
+  "params": {
+   "stop": [
+    "<|im_start|>",
+    "<|im_end|>"
+   ]
+  },
+  "ref": "smollm2:135m",
+  "weights": 270885952
+ }
+]

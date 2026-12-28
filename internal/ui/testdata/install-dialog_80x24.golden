@@ -1,0 +1,24 @@
+╭─ 1 Machine ────────────────────╮╭─ Overview ─ Context ───────────────────────╮
+│ RAM █████░░░░░░░░ 32.0G total  ││ gpt-oss:120b                               │
+│ For models 17.1 GiB now · 33.… ││ gpt-oss · 116.8B · MXFP4                   │
+│ 8 cores · NVIDIA 1.3G VRAM fr… ││                                            │
+╰──╭───────────────────────────────────────────────────────────────────────╮m… │
+╭─ │                                                                       │   │
+│  │  Install gpt-oss:120b?                                                │   │
+│  │                                                                       │   │
+│  │  Download    60.9 GiB                                                 │   │
+│  │  Free disk   182 GiB  on /usr/share/ollama/.ollama/models             │   │
+╰──│  Here        ✘ too big                                                │y… │
+╭─ │  License     Apache License                                           │r… │
+│  │                                                                       │   │
+╰──│  It downloads in the background (panel 5).                            │   │
+╭─ │                                                                       │   │
+│  │  This model does not fit in this machine's memory. It would not run.  │   │
+│  │                                                                       │   │
+│  │  [y] download   [n] cancel   [esc] close                              │   │
+│ ▌│                                                                       │   │
+╰──╰───────────────────────────────────────────────────────────────────────╯   │
+╭─ 5 Tasks ──────────────────────╮│                                            │
+│ no downloads                   ││                                            │
+╰────────────────────────────────╯╰────────────────────────────────────────────╯
+ i install · t context · r refresh · f fits … DEMO · budget 17.1 GiB · ● Ollama

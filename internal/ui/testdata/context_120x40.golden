@@ -1,0 +1,40 @@
+╭─ 1 Machine ──────────────────────────╮╭─ Overview ─ Context ─ Compare ─ Chat ─ Agent ────────────────────────────────╮
+│ RAM ███████░░░░░░░░░░░░ 32.0G total  ││ qwen3:8b  ·  4.9 GiB weights · 144 KiB per token                             │
+│ For models 17.1 GiB now · 33.1 GiB … ││                                                                              │
+│ 8 cores · NVIDIA 1.3G VRAM free      ││     CONTEXT     KV f16   TOTAL f16      q8_0      q4_0                       │
+╰──────────────────────────────────────╯│          2k    288 MiB     5.9 GiB   5.8 GiB   5.7 GiB                       │
+╭─ 2 Runtimes ─────────────────────────╮│          4k    576 MiB     6.2 GiB   5.9 GiB   5.8 GiB                       │
+│   ● Ollama                ! v0.40.16 ││ ▌        8k    1.1 GiB     6.7 GiB   6.2 GiB   5.9 GiB                       │
+│   ○ llama.cpp          not installed ││         16k    2.2 GiB     7.9 GiB   6.8 GiB   6.2 GiB                       │
+│   ◐ LM Studio                stopped ││         32k    4.5 GiB    10.1 GiB   8.0 GiB   6.9 GiB                       │
+│   ○ vLLM               not installed ││         40k    5.6 GiB    11.2 GiB   8.6 GiB   7.2 GiB                       │
+╰────────────────────────────── 1 of 4 ╯│ green fits now (23.5 GiB) · yellow after freeing (33.1 GiB) · red never      │
+╭─ 3 Models ───────────────────────────╮│                                                                              │
+│ Running in Ollama (1)                ││ Selected 8k → about 6.7 GiB  ✔ fits now                                      │
+│ ▌ ● qwen3:8b           6.4G   8k  4m ││ Largest now: 40k (f16 KV), 40k with q8_0                                     │
+│ Available (2)                        ││ ↑↓ pick · ←→ ±1k · enter run with it                                         │
+│     gemma3:12b         7.6G  23k   ✔ ││                                                                              │
+│     llama3.1:8b        4.6G  94k   ✔ ││ Ollama uses one KV cache type for the whole server (OLLAMA_KV_CACHE_TYPE,    │
+│                                      ││ default f16); q8_0 and q4_0 show what switching would save.                  │
+│                                      ││                                                                              │
+│                                      ││                                                                              │
+│                                      ││                                                                              │
+│                                      ││                                                                              │
+│                                      ││                                                                              │
+│                                      ││                                                                              │
+│                                      ││                                                                              │
+│                                      ││                                                                              │
+│                                      ││                                                                              │
+╰────────────────────────────── 1 of 3 ╯│                                                                              │
+╭─ 4 Catalog ──────────────────────────╮│                                                                              │
+│   ✔ smollm2:135m           258M   8k ││                                                                              │
+│   ✔ qwen3:0.6b             498M  40k ││                                                                              │
+│   ✔ llama3.2:1b            1.2G 128k ││                                                                              │
+│   ✔ gemma3:1b              769M  32k ││                                                                              │
+│   ✔ deepseek-r1:1.5b       1.0G 128k ││                                                                              │
+│   ✔ qwen3:1.7b             1.3G  40k ││                                                                              │
+╰───────────────────────────── 1 of 34 ╯│                                                                              │
+╭─ 5 Tasks ────────────────────────────╮│                                                                              │
+│ no downloads                         ││                                                                              │
+╰──────────────────────────────────────╯╰──────────────────────────────────────────────────────────────────── esc back ╯
+ ↑↓ context · ←→ ±1k · enter use · esc back · c chat · space load/unload · r runner … DEMO · budget 17.1 GiB · ● Ollama

@@ -1,0 +1,24 @@
+╭─ 1 Machine ────────────────────╮╭─ Overview─Context─Compare─Chat─Agent ──────╮
+│ RAM █████░░░░░░░░ 32.0G total  ││ Compare  ·  same question, one after the … │
+│ For models 17.1 GiB now · 33.… ││                                            │
+│ 8 cores · NVIDIA 1.3G VRAM fr… ││ Question    Explain in a few sentences how │
+╰────────────────────────────────╯│             a refrigerator keeps food      │
+╭─ 2 Runtimes ───────────────────╮│             cold.                          │
+│   ● Ollama          ! v0.40.16 ││ Replies     cut at 256 tokens              │
+│   ○ llama.cpp    not installed ││ Context     4k for everyone                │
+│   ◐ LM Studio          stopped ││                                            │
+│   ○ vLLM         not installed ││ ▌ [x] qwen3:8b           Oll… not measured │
+╰──────────────────────── 1 of 4 ╯│   [ ] gemma3:12b         Oll… not measured │
+╭─ 3 Models ─────────────────────╮│   [ ] llama3.1:8b        Oll… not measured │
+│ Running in Ollama (1)          ││                                            │
+│ ▌ ● qwen3:8b     6.4G   8k  4m ││ enter run · space pick · p question · l l… │
+│ Available (2)                  ││                                            │
+│     gemma3:12b   7.6G  23k   ✔ ││                                            │
+╰──────────────────────── 1 of 3 ╯│                                            │
+╭─ 4 Catalog ────────────────────╮│                                            │
+│   ✔ smollm2:135m     258M   8k ││                                            │
+╰─────────────────────── 1 of 34 ╯│                                            │
+╭─ 5 Tasks ──────────────────────╮│                                            │
+│ no downloads                   ││                                            │
+╰────────────────────────────────╯╰────────────────────────────────── esc back ╯
+ enter run · space pick · p question · l len… DEMO · budget 17.1 GiB · ● Ollama

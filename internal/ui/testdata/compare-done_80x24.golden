@@ -1,0 +1,24 @@
+╭─ 1 Machine ────────────────────╮╭─ Overview─Context─Compare─Chat─Agent ──────╮
+│ RAM █████░░░░░░░░ 32.0G total  ││ Explain in a few sentences how a refriger… │
+│ For models 17.1 GiB now · 33.… ││                                            │
+│ 8 cores · NVIDIA 1.3G VRAM fr… ││ qwen3:8b Ollama                            │
+╰────────────────────────────────╯│   ██████████ 42.7 tok/s · 6.0 GiB          │
+╭─ 2 Runtimes ───────────────────╮│ qwen3:8b llama.cpp                         │
+│   ● Ollama          ! v0.40.16 ││   ████████░░ 32.0 tok/s · ~6.0 GiB         │
+│   ○ llama.cpp    not installed ││                                            │
+│   ◐ LM Studio          stopped ││ Fastest: qwen3:8b in Ollama, 1.3× the next │
+│   ○ vLLM         not installed ││ one                                        │
+╰──────────────────────── 1 of 4 ╯│                                            │
+╭─ 3 Models ─────────────────────╮│ qwen3:8b                                   │
+│ Running in Ollama (1)          ││ Ollama · 256 tokens, ~40 thinking          │
+│ ▌ ● qwen3:8b     6.4G   8k  4m ││ Local models trade some quality for        │
+│ Available (2)                  ││ privacy and zero cost per token. On this   │
+│     gemma3:12b   7.6G  23k   ✔ ││ machine an 8B model at 4-bit quantisation  │
+╰──────────────────────── 1 of 3 ╯│ fits in the GPU's 8 GiB with room for an   │
+╭─ 4 Catalog ────────────────────╮│ 8k context, so replies arrive at a         │
+│   ✔ smollm2:135m     258M   8k ││ comfortable reading speed. Larger contexts │
+╰─────────────────────── 1 of 34 ╯│ spill into system RAM and slow down. …     │
+╭─ 5 Tasks ──────────────────────╮│                                            │
+│ no downloads                   ││ enter run again · e change · ↑↓ scroll     │
+╰────────────────────────────────╯╰────────────────────────────────── esc back ╯
+ enter run · e change · ↑↓ move · esc back ·… DEMO · budget 17.1 GiB · ● Ollama

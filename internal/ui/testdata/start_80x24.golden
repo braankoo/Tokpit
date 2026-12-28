@@ -1,0 +1,24 @@
+╭─ 1 Machine ────────────────────╮╭─ Overview ─────────────────────────────────╮
+│ RAM █████░░░░░░░░ 32.0G total  ││ MACHINE                                    │
+│ For models 17.1 GiB now · 33.… ││ System      linux/amd64                    │
+│ 8 cores · NVIDIA 1.3G VRAM fr… ││ CPU         AMD Ryzen 7 7840HS w/ Radeon … │
+╰────────────────────────────────╯│             8 cores, 16 threads            │
+╭─ 2 Runtimes ───────────────────╮│ GPU         GeForce RTX 4060 Laptop GPU    │
+│   ● Ollama          ! v0.40.16 ││             8.0 GiB VRAM, 1.3 GiB free     │
+│   ○ llama.cpp    not installed ││                                            │
+│   ◐ LM Studio          stopped ││ MEMORY                                     │
+│   ○ vLLM         not installed ││ RAM         █████████████░░░░░ 32.0 GiB    │
+╰──────────────────────── 1 of 4 ╯│             █ 12.5 GiB apps  █ 0 B models… │
+╭─ 3 Models ─────────────────────╮│ Available   19.5 GiB                       │
+│ Running in Ollama (1)          ││ Reserve     − 3.2 GiB  (auto: 10% of RAM,… │
+│   ● qwen3:8b     6.4G   8k  4m ││ For models  17.1 GiB now                   │
+│ Available (2)                  ││             33.1 GiB after closing apps a… │
+│     gemma3:12b   7.6G  23k   ✔ ││             836 MiB of it is free GPU mem… │
+╰──────────────────────── 1 of 3 ╯│ Swap        8.0 GiB, 0 B used (never coun… │
+╭─ 4 Catalog ────────────────────╮│ Loaded      qwen3:8b 6.4 GiB in Ollama (G… │
+│   ✔ smollm2:135m     258M   8k ││                                            │
+╰─────────────────────── 1 of 34 ╯│ WARNINGS                                   │
+╭─ 5 Tasks ──────────────────────╮│ ! Ollama listens on all network interfaces │
+│ no downloads                   ││   (port 11434): other machines on your     │
+╰────────────────────────────────╯╰────────────────────────────────────────────╯
+ c chat · enter open · ? keys                 DEMO · budget 17.1 GiB · ● Ollama

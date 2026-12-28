@@ -1,0 +1,24 @@
+╭─ 1 Machine ────────────────────╮╭─ Overview─Context─Compare─Chat─Agent ──────╮
+│ RAM █████░░░░░░░░ 32.0G total  ││ Coding agent  ·  Pi with qwen3:8b          │
+│ For models 17.1 GiB now · 33.… ││                                            │
+│ 8 cores · NVIDIA 1.3G VRAM fr… ││ Pi reads and edits files and runs commands │
+╰────────────────────────────────╯│ in the folder below, using this model. It  │
+╭─ 2 Runtimes ───────────────────╮│ asks before it changes a file or runs a    │
+│   ● Ollama          ! v0.40.16 ││ command.                                   │
+│   ○ llama.cpp    not installed ││                                            │
+│   ◐ LM Studio          stopped ││ Pi          not installed · i installs it  │
+│   ○ vLLM         not installed ││ Runs with   Ollama (r changes it)          │
+╰──────────────────────── 1 of 4 ╯│ Context     32k · about 10.1 GiB of memory │
+╭─ 3 Models ─────────────────────╮│ Folder      /home/demo/project             │
+│ Running in Ollama (1)          ││                                            │
+│ ▌ ● qwen3:8b     6.4G   8k  4m ││ ! A command you allow can do anything you  │
+│ Available (2)                  ││ can. Use a folder you have in git or can   │
+│     gemma3:12b   7.6G  23k   ✔ ││ lose.                                      │
+╰──────────────────────── 1 of 3 ╯│                                            │
+╭─ 4 Catalog ────────────────────╮│ i install Pi · f folder                    │
+│   ✔ smollm2:135m     258M   8k ││                                            │
+╰─────────────────────── 1 of 34 ╯│                                            │
+╭─ 5 Tasks ──────────────────────╮│                                            │
+│ no downloads                   ││                                            │
+╰────────────────────────────────╯╰────────────────────────────────── esc back ╯
+ enter start · f folder · i install Pi · esc… DEMO · budget 17.1 GiB · ● Ollama

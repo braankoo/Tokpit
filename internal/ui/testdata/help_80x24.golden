@@ -1,0 +1,24 @@
+╭╭────────────────────────────────────────────────────────────────────────────╮╮
+││                                                                            ││
+││  Catalog                                                                   ││
+││    i                   download the model (shows size, disk and fit firs…  ││
+╰│    c                   chat with the model, if installed (not here)        ││
+╭│    t                   choose the context size and see memory at each      ││
+││    r                   look for new and popular models on ollama.com (in…  ││
+││    f                   show only models that fit now                       ││
+││    /                   filter; enter looks up any Ollama model by name     ││
+││    enter               move focus to the main panel                        ││
+╰│    ↑↓ jk pgup/dn g G   move in the list                                    ││
+╭│    ←→ hl               previous / next panel                               ││
+││                                                                            ││
+╰│  Everywhere                                                                ││
+╭│    ?                   show all keys for this place                        ││
+││    1–5                 jump to panel 1–5                                   ││
+││    tab                 next panel                                          ││
+││    shift+tab           previous panel                                      ││
+││    [/]                 previous / next tab of the main panel               ││
+╰│  … enlarge the window to see all                                           ││
+╭│  [esc] close                                                               ││
+││                                                                            ││
+╰╰────────────────────────────────────────────────────────────────────────────╯╯
+ i install · t context · r refresh · f fits … DEMO · budget 17.1 GiB · ● Ollama

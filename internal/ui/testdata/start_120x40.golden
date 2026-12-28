@@ -1,0 +1,40 @@
+╭─ 1 Machine ──────────────────────────╮╭─ Overview ───────────────────────────────────────────────────────────────────╮
+│ RAM ███████░░░░░░░░░░░░ 32.0G total  ││ MACHINE                                                                      │
+│ For models 17.1 GiB now · 33.1 GiB … ││ System      linux/amd64                                                      │
+│ 8 cores · NVIDIA 1.3G VRAM free      ││ CPU         AMD Ryzen 7 7840HS w/ Radeon 780M Graphics                       │
+╰──────────────────────────────────────╯│             8 cores, 16 threads                                              │
+╭─ 2 Runtimes ─────────────────────────╮│ GPU         GeForce RTX 4060 Laptop GPU                                      │
+│   ● Ollama                ! v0.40.16 ││             8.0 GiB VRAM, 1.3 GiB free                                       │
+│   ○ llama.cpp          not installed ││                                                                              │
+│   ◐ LM Studio                stopped ││ MEMORY                                                                       │
+│   ○ vLLM               not installed ││ RAM         ████████████████████████████████████░░░░░░░░░░░░░░ 32.0 GiB      │
+╰────────────────────────────── 1 of 4 ╯│             █ 12.5 GiB apps  █ 0 B models  █ 10.5 GiB cache  9.0 GiB free    │
+╭─ 3 Models ───────────────────────────╮│ Available   19.5 GiB                                                         │
+│ Running in Ollama (1)                ││ Reserve     − 3.2 GiB  (auto: 10% of RAM, at least 2 GiB)                    │
+│   ● qwen3:8b           6.4G   8k  4m ││ For models  17.1 GiB now                                                     │
+│ Available (2)                        ││             33.1 GiB after closing apps and unloading models                 │
+│     gemma3:12b         7.6G  23k   ✔ ││             836 MiB of it is free GPU memory                                 │
+│     llama3.1:8b        4.6G  94k   ✔ ││ Swap        8.0 GiB, 0 B used (never counted)                                │
+│                                      ││ Loaded      qwen3:8b 6.4 GiB in Ollama (GPU) · unloads in 4m12s              │
+│                                      ││                                                                              │
+│                                      ││ WARNINGS                                                                     │
+│                                      ││ ! Ollama listens on all network interfaces (port 11434): other machines on   │
+│                                      ││   your network can use it. Ollama has no authentication. Unless that is      │
+│                                      ││   intended, set OLLAMA_HOST=127.0.0.1.                                       │
+│                                      ││                                                                              │
+│                                      ││                                                                              │
+│                                      ││                                                                              │
+│                                      ││                                                                              │
+╰────────────────────────────── 1 of 3 ╯│                                                                              │
+╭─ 4 Catalog ──────────────────────────╮│                                                                              │
+│   ✔ smollm2:135m           258M   8k ││                                                                              │
+│   ✔ qwen3:0.6b             498M  40k ││                                                                              │
+│   ✔ llama3.2:1b            1.2G 128k ││                                                                              │
+│   ✔ gemma3:1b              769M  32k ││                                                                              │
+│   ✔ deepseek-r1:1.5b       1.0G 128k ││                                                                              │
+│   ✔ qwen3:1.7b             1.3G  40k ││                                                                              │
+╰───────────────────────────── 1 of 34 ╯│                                                                              │
+╭─ 5 Tasks ────────────────────────────╮│                                                                              │
+│ no downloads                         ││                                                                              │
+╰──────────────────────────────────────╯╰──────────────────────────────────────────────────────────────────────────────╯
+ c chat · enter open · ? keys                                                         DEMO · budget 17.1 GiB · ● Ollama

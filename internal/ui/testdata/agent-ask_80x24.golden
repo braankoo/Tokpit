@@ -1,0 +1,24 @@
+╭─ 1 Machine ────────────────────╮╭─ Overview─Context─Compare─Chat─Agent ──────╮
+│ RAM █████░░░░░░░░ 32.0G total  ││ agent · qwen3:8b in Ollama · /home/demo/p… │
+│ For models 17.1 GiB now · 33.… ││ you                                        │
+│ 8 cores · NVIDIA 1.3G VRAM fr… ││ Make Greet use the name                    │
+╰────────────────────────────────╯│                                            │
+╭─ 2 Runtimes ───────────────────╮│ thought for about 1 token                  │
+│   ● Ollama          ! v0.40.16 ││                                            │
+│   ○ llama.cpp    not installed ││ ✔ read greet.go                            │
+│   ◐ LM Studio          stopped ││                                            │
+│   ○ vLLM         not installed ││ ✔ edit greet.go                            │
+╰──────────────────────── 1 of 4 ╯│   -5 return "Hello"                        │
+╭─ 3 Models ─────────────────────╮│   +5 return "Hello, " + name               │
+│ Running in Ollama (1)          ││                                            │
+│ ▌ ● qwen3:8b     6.4G   8k  4m ││                                            │
+│ Available (2)                  ││                                            │
+│     gemma3:12b   7.6G  23k   ✔ ││                                            │
+╰──────────────────────── 1 of 3 ╯│ ? Run this command?                        │
+╭─ 4 Catalog ────────────────────╮│   go test ./...                            │
+│   ✔ smollm2:135m     258M   8k ││ [y] yes  [n] no  [a] always allow command… │
+╰─────────────────────── 1 of 34 ╯│                                            │
+╭─ 5 Tasks ──────────────────────╮│ Context █░░░░░░░░░░░░░░░░░░ ~1810 / 32k 5% │
+│ no downloads                   ││ █ earlier 1810  █ new 0  █ reply 0         │
+╰────────────────────────────────╯╰────────────────────────────────────────────╯
+ y yes · n no · a always · esc stop · ? keys  DEMO · budget 17.1 GiB · ● Ollama

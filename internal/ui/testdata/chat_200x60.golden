@@ -1,0 +1,60 @@
+╭─ 1 Machine ──────────────────────────────────────╮╭─ Overview ─ Context ─ Compare ─ Chat ─ Agent ────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ RAM ████████████░░░░░░░░░░░░░░░░░░░ 32.0G total  ││ qwen3:8b · Ollama · context 8k · 6.4 GiB in memory                                                                                               │
+│ For models 17.1 GiB now · 33.1 GiB freed         ││ you                                                                                                                                              │
+│ 8 cores · NVIDIA 1.3G VRAM free                  ││ What fits on this machine?                                                                                                                       │
+╰──────────────────────────────────────────────────╯│                                                                                                                                                  │
+╭─ 2 Runtimes ─────────────────────────────────────╮│ qwen3:8b                                                                                                                                         │
+│   ● Ollama                            ! v0.40.16 ││ Local models trade some quality for privacy and zero cost per token. On this machine an 8B model at 4-bit quantisation fits in the GPU's 8 GiB   │
+│   ○ llama.cpp                      not installed ││ with room for an 8k context, so replies arrive at a comfortable reading speed. Larger contexts spill into system RAM and slow down.              │
+│   ◐ LM Studio                            stopped ││ Ollama · read 40 tokens at 100 tok/s · wrote 700 tokens at 35.0 tok/s                                                                            │
+│   ○ vLLM                           not installed ││ chat so far 740 tokens of 8k context (9%) · about 104 MiB of memory                                                                              │
+╰────────────────────────────────────────── 1 of 4 ╯│                                                                                                                                                  │
+╭─ 3 Models ───────────────────────────────────────╮│ you                                                                                                                                              │
+│ Running in Ollama (1)                            ││ And with a larger context?                                                                                                                       │
+│ ▌ ● qwen3:8b                       6.4G   8k  4m ││                                                                                                                                                  │
+│ Available (2)                                    ││ qwen3:8b                                                                                                                                         │
+│     gemma3:12b                     7.6G  23k   ✔ ││ Local models trade some quality for privacy and zero cost per token. On this machine an 8B model at 4-bit quantisation fits in the GPU's 8 GiB   │
+│     llama3.1:8b                    4.6G  94k   ✔ ││ with room for an 8k context, so replies arrive at a comfortable reading speed. Larger contexts spill into system RAM and slow down.              │
+│                                                  ││ Ollama · read 940 tokens at 2350 tok/s · wrote 700 tokens at 35.0 tok/s                                                                          │
+│                                                  ││ chat so far 1640 tokens of 8k context (20%) · about 231 MiB of memory                                                                            │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││ you                                                                                                                                              │
+│                                                  ││ Thanks, sum it up.                                                                                                                               │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││ qwen3:8b                                                                                                                                         │
+│                                                  ││ Local models trade some quality for privacy and zero cost per token. On this machine an 8B model at 4-bit quantisation fits in the GPU's 8 GiB   │
+│                                                  ││ with room for an 8k context, so replies arrive at a comfortable reading speed. Larger contexts spill into system RAM and slow down.              │
+│                                                  ││ Ollama · read 1840 tokens at 4600 tok/s · wrote 700 tokens at 35.0 tok/s                                                                         │
+│                                                  ││ chat so far 2540 tokens of 8k context (31%) · about 357 MiB of memory                                                                            │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+│                                                  ││                                                                                                                                                  │
+╰────────────────────────────────────────── 1 of 3 ╯│                                                                                                                                                  │
+╭─ 4 Catalog ──────────────────────────────────────╮│                                                                                                                                                  │
+│   ✔ smollm2:135m                       258M   8k ││                                                                                                                                                  │
+│   ✔ qwen3:0.6b                         498M  40k ││                                                                                                                                                  │
+│   ✔ llama3.2:1b                        1.2G 128k ││                                                                                                                                                  │
+│   ✔ gemma3:1b                          769M  32k ││                                                                                                                                                  │
+│   ✔ deepseek-r1:1.5b                   1.0G 128k ││ Context █████████████████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 2540 / 8k 31% │
+│   ✔ qwen3:1.7b                         1.3G  40k ││ █ earlier 1640  █ you 200  █ reply 700                                                                                                growth ▃▆█ │
+╰───────────────────────────────────────── 1 of 34 ╯│ ┃ Message qwen3:8b  (/clear starts a new chat)                                                                                                   │
+╭─ 5 Tasks ────────────────────────────────────────╮│ ┃                                                                                                                                                │
+│ no downloads                                     ││ ┃                                                                                                                                                │
+╰──────────────────────────────────────────────────╯╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+ enter send · ctrl+r history · ctrl+j newline · pgup/pgdn scroll · esc stop / back · ? keys                                                                           DEMO · budget 17.1 GiB · ● Ollama
